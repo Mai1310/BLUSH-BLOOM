@@ -326,7 +326,7 @@ nav a:hover {
   margin-top: 15px;
   color: #e8d8dd;
   font-size: 11px;
-}
+}g
 @media (max-width: 800px) {
   .site-header {
     flex-direction: column;
