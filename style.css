@@ -1,4 +1,3 @@
-/* Basic page colors and text settings. */
 body {
   margin: 0;
   background-color: #fff9fb;
@@ -7,7 +6,6 @@ body {
   line-height: 1.6;
 }
 
-/* The same heading font is used throughout the page. */
 h1,
 h2,
 h3 {
@@ -15,7 +13,6 @@ h3 {
   line-height: 1.25;
 }
 
-/* Header and navigation. */
 .site-header {
   padding: 18px 7%;
   background-color: #ffffff;
@@ -48,8 +45,6 @@ nav a {
 nav a:hover {
   color: #ad587a;
 }
-
-/* Hero section with a welcome message and local photo. */
 .hero {
   padding: 55px 8%;
   background-color: #fce4ec;
@@ -108,7 +103,6 @@ nav a:hover {
   background-color: #825066;
 }
 
-/* General spacing and headings for the main page sections. */
 .section {
   padding: 58px 7%;
   text-align: center;
@@ -133,7 +127,7 @@ nav a:hover {
   background-color: #fff3f7;
 }
 
-/* Product cards show a picture, category, brand, description, and price. */
+
 .product-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -200,7 +194,6 @@ nav a:hover {
   font-weight: bold;
 }
 
-/* Three small advice cards make the tips easy to read. */
 .tips-section {
   background-color: #ffffff;
 }
@@ -234,7 +227,7 @@ nav a:hover {
   font-size: 13px;
 }
 
-/* About section uses a soft blush background. */
+
 .about-section {
   background-color: #fce4ec;
 }
@@ -244,7 +237,7 @@ nav a:hover {
   margin: 12px auto 0;
 }
 
-/* Contact information and the sample contact form. */
+
 .contact-section {
   display: flex;
   justify-content: center;
@@ -303,7 +296,6 @@ nav a:hover {
   font-size: 11px;
 }
 
-/* Footer links provide another way to move through the page. */
 .site-footer {
   padding: 28px 7%;
   background-color: #382b2e;
@@ -335,8 +327,6 @@ nav a:hover {
   color: #e8d8dd;
   font-size: 11px;
 }
-
-/* On smaller screens, cards stack into fewer columns. */
 @media (max-width: 800px) {
   .site-header {
     flex-direction: column;
